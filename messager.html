@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мессенджер</title>
+    <link rel="stylesheet" href="styles/styl_f_messages.css">
+</head>
+<body>
+    <div id="container">
+        <aside id="sidebar">
+            <ul id="contacts-list">
+                <li onclick="selectContact(this)" data-id="Alice">Alice</li>
+                <li onclick="selectContact(this)" data-id="Bob">Bob</li>
+                <li onclick="selectContact(this)" data-id="Charlie">Charlie</li>
+            </ul>
+        </aside>
+        <section id="chat-section">
+            <header id="contact-header">
+                <span id="contact-name">Выбор контакта</span>
+            </header>
+            <div id="messages"></div>
+            <footer id="chat-footer">
+                <textarea id="new-message-input" placeholder="Введите сообщение..."></textarea>
+                <button id="send-button">Отправить</button>
+            </footer>
+        </section>
+    </div>
+    <div id="user-info" class="bottom-left"></div> <!-- Новый контейнер для имени пользователя -->
+
+    <script src="script.js"></script>
+</body>
+</html>
